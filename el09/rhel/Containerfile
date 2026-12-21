@@ -1,4 +1,4 @@
-FROM registry.redhat.io/rhel9/rhel-bootc:9.9-1797503843
+FROM registry.redhat.io/rhel9/rhel-bootc:9.9-1797830527
 
 COPY static/ /
 
