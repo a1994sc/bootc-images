@@ -1,8 +1,9 @@
-# github.com/containerd/containerd/v2 v2.4.3
+# github.com/containerd/containerd/v2 v2.4.4
 ## explicit; go 1.26.3
 github.com/containerd/containerd/v2/core/content
 github.com/containerd/containerd/v2/core/images
 github.com/containerd/containerd/v2/core/images/archive
+github.com/containerd/containerd/v2/core/internal/traversal
 github.com/containerd/containerd/v2/internal/lazyregexp
 github.com/containerd/containerd/v2/internal/randutil
 github.com/containerd/containerd/v2/pkg/archive/compression
